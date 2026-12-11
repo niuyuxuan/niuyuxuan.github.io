@@ -8,6 +8,11 @@ avatar:
   img: /img/avatar.png
   effect: false
 
+# 目录：标题里已经手写了序号（「一、」「1.」），关掉 TOC 自动编号，
+# 否则目录会显示成「1. 1. 按 scroll 全量导出数据」这种双重编号。
+toc:
+  number: false
+
 # Pjax 动态加载(无刷新切换页面)
 pjax:
   enable: true
