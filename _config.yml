@@ -80,7 +80,10 @@ meta_generator: true
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 ## updated_option supports 'mtime', 'date', 'empty'
-updated_option: 'mtime'
+## 用 'date'：文章未显式写 updated 时，用 front-matter 的 date 兜底。
+## 若用 'mtime'，CI 每次 checkout 都会刷新文件时间，导致所有文章显示同一天"更新于"。
+## 需要标注修订时间时，在 front-matter 里显式写 updated。
+updated_option: 'date'
 
 # Pagination
 ## Set per_page to 0 to disable pagination

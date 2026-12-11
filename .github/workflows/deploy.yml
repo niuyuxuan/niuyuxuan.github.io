@@ -34,6 +34,9 @@ jobs:
       - name: 生成静态站点
         run: npx hexo clean && npx hexo generate
 
+      - name: 检查产物（排版/图片/引号）
+        run: node tools/check-html.js
+
       - name: 配置 GitHub Pages
         uses: actions/configure-pages@v5
 

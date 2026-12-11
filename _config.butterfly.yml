@@ -1,6 +1,13 @@
 # Butterfly 主题覆盖配置
 # 完整配置项参考 node_modules/hexo-theme-butterfly/_config.yml
 
+# 头像(侧栏作者卡 + 文章底部作者卡)
+# 换成自己的照片时，直接替换 source/img/avatar.png 即可，无需改配置。
+# effect: true 会在鼠标悬停时旋转，按需开启。
+avatar:
+  img: /img/avatar.png
+  effect: false
+
 # Pjax 动态加载(无刷新切换页面)
 pjax:
   enable: true
